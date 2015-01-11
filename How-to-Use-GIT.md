@@ -17,5 +17,13 @@ You should never actually do work in the **master** branch; it acts as a release
 
 So, click on the master branch name at the top. In the text field, type a name for your new branch, like "dev-yourname" and hit Enter. The field should now have your new branch name selected. Any local changes you make now will safely go here and do not affect the master branch.
 
+You can create as many branches as you want, where each might be for something different.
+
 # Submitting
-x
+Before doing any actual work, verify that you understand the workflow. Right click on the repo name in the far left panel, monster-mobile, and select the option to View in Explorer. Then, add a new text file in the open directory with any name (ex: test.txt).
+
+Go back to the Github app and wait a second for it to update. You should see the new file listed on the right, and an Uncommitted Changes dialog on the left. Type a short description for the change and hit the Commit button. After it processes, you will see an alert by the Sync button at the top. Click on sync to publish your changes to Github.
+
+To verify everything worked, go to the project on the Github site: [monster-mobile](https://github.com/lunch-group/monster-mobile). Your new file should **not** be listed on this page. Just above the list of files, you will see a drop down that says "branch: master" in it. Click on this and select the dev branch you created in the app. Now you **should** see the new file listed.
+
+Finally, if you want your changes to be reflected in the master build, you will have to Merge them. Above the list of files, you will see a green button that says "Compare & pull request". Click it. At the top of the next page, you will see two drop downs with the name of two branches in them. You do not need to use them now, but note that the first is the To branch, and the other is the From branch. All you have to do is click the green button on the right that says "Create pull request". Any commit notes you already submitted will automatically be copied over. On the next page, near the middle, you should see another green button that says "Merge pull request". Click that, add any extra comments, and then click **Commit**. If you switch back to the master branch, you should now see the new file there as well.
