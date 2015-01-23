@@ -30,4 +30,5 @@ Finally, if you want your changes to be reflected in the master build, you will 
 
 # Releases
 
+http://git-scm.com/book/en/v2/Git-Basics-Tagging
 https://help.github.com/articles/creating-releases/
