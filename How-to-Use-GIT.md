@@ -33,7 +33,7 @@ Finally, if you want your changes to be reflected in the master build, you will 
 
 If you don't see the words _unmerged_ or _Conflict_ anywhere, you're all set. For more on this process and some tips on resolving conflicts, [click here](http://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging).
 
-It may be necessary to force the merge, which can be done with: **git merge branch -X ours**
+It may be necessary to force the merge, which can be done with: **git merge branch -X ours**. If you already tried merging though, first you have to run: **git merge --abort**
 
 UNRELIABLE MERGE METHOD: Warning, there is no easy way of resolving conflicts with this method. On github.com, above the list of files on the repository page, you will see a green button that says "Compare & pull request". Click it. At the top of the next page, you will see two drop downs with the name of two branches in them. You do not need to use them now, but note that the first is the To branch, and the other is the From branch. All you have to do is click the green button on the right that says "Create pull request". Any commit notes you already submitted will automatically be copied over. On the next page, near the middle, you should see another green button that says "Merge pull request". Click that, add any extra comments, and then click **Confirm merge**. If you switch back to the master branch, you should now see the new file there as well.
 
